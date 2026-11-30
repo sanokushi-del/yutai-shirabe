@@ -1,6 +1,59 @@
 [
   {
     "auto": true,
+    "code": "9213",
+    "date": "2026-11-30",
+    "kind": "新設",
+    "name": "セイファート",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261130588481.pdf",
+    "summary": "",
+    "title": "株主優待制度の導入に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "7630",
+    "date": "2026-11-30",
+    "kind": "廃止",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261130589178.pdf",
+    "summary": "",
+    "title": "2027年２月期の期末配当予想の修正（無配）及び株主優待制度の廃止に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "6305",
+    "date": "2026-11-30",
+    "kind": "その他",
+    "name": "日立建機",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261130588795.pdf",
+    "summary": "",
+    "title": "株式分割、定款一部変更、配当予想の修正及び株主優待品の贈呈に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "6031",
+    "date": "2026-11-30",
+    "kind": "拡充",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261130588811.pdf",
+    "summary": "",
+    "title": "株主優待制度の拡充に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "5992",
+    "date": "2026-11-30",
+    "kind": "新設",
+    "name": "中央発条",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261126587057.pdf",
+    "summary": "",
+    "title": "株主優待制度の導入に関するお知らせ"
+  },
+  {
+    "auto": true,
     "code": "8006",
     "date": "2026-11-27",
     "kind": "変更",
