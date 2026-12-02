@@ -1,6 +1,48 @@
 [
   {
     "auto": true,
+    "code": "9778",
+    "date": "2026-12-02",
+    "kind": "変更",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261201590223.pdf",
+    "summary": "",
+    "title": "株式分割、株式分割に伴う定款の一部変更、配当予想の修正および株主優待制度の変更に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "8946",
+    "date": "2026-12-02",
+    "kind": "その他",
+    "name": "エイシアンスター",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261202590658.pdf",
+    "summary": "",
+    "title": "暗号資産BNBを活用した株主優待制度の詳細決定に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "9791",
+    "date": "2026-12-01",
+    "kind": "拡充",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261130588585.pdf",
+    "summary": "",
+    "title": "株主優待制度の変更（拡充）に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "3475",
+    "date": "2026-12-01",
+    "kind": "その他",
+    "name": "グッドコムアセット",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261201589698.pdf",
+    "summary": "",
+    "title": "上場11周年記念株主優待の実施に関するお知らせ"
+  },
+  {
+    "auto": true,
     "code": "3261",
     "date": "2026-12-01",
     "kind": "廃止",
