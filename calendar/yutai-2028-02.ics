@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:優待しらべ 権利付き最終日
 BEGIN:VEVENT
 UID:yutai-last-2028-02-16@yutai-shirabe.com
-DTSTAMP:20261118T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20280216
 DTEND;VALUE=DATE:20280217
 SUMMARY:株主優待 権利付き最終日（7社）
@@ -18,13 +18,26 @@ URL:https://yutai-shirabe.com/calendar/2028-02.html#d-2028-02-16
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:yutai-last-2028-02-24@yutai-shirabe.com
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20280224
+DTEND;VALUE=DATE:20280225
+SUMMARY:株主優待 権利付き最終日（1社）
+DESCRIPTION:権利付き最終日の会社: 1社（必要株数100株以下
+ は1社）。\n基準日の2営業日前として計算した日付で、
+ 推定を含みます。\nhttps://yutai-shirabe.com/calendar/2028-02.html#
+ d-2028-02-24
+URL:https://yutai-shirabe.com/calendar/2028-02.html#d-2028-02-24
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:yutai-last-2028-02-25@yutai-shirabe.com
-DTSTAMP:20261118T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20280225
 DTEND;VALUE=DATE:20280226
-SUMMARY:株主優待 権利付き最終日（119社）
-DESCRIPTION:権利付き最終日の会社: 119社（必要株数100株以
- 下は92社）。\n基準日の2営業日前として計算した日付で
+SUMMARY:株主優待 権利付き最終日（124社）
+DESCRIPTION:権利付き最終日の会社: 124社（必要株数100株以
+ 下は96社）。\n基準日の2営業日前として計算した日付で
  、推定を含みます。\nhttps://yutai-shirabe.com/calendar/2028-02.ht
  ml#d-2028-02-25
 URL:https://yutai-shirabe.com/calendar/2028-02.html#d-2028-02-25
