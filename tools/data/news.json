@@ -1,6 +1,26 @@
 [
   {
     "auto": true,
+    "code": "2109",
+    "date": "2026-12-08",
+    "kind": "変更",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261208592960.pdf",
+    "summary": "",
+    "title": "株主優待制度の一部変更に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "205A",
+    "date": "2026-12-08",
+    "kind": "その他",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261208593300.pdf",
+    "summary": "",
+    "title": "「多階建てシェア型株主優待」の特別基準日（2026年11月30日）における 対象株主数確定に関するお知らせ"
+  },
+  {
+    "auto": true,
     "code": "4922",
     "date": "2026-12-07",
     "kind": "変更",
