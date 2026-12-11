@@ -1,6 +1,56 @@
 [
   {
     "auto": true,
+    "code": "9632",
+    "date": "2026-12-10",
+    "kind": "廃止",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261210594170.pdf",
+    "summary": "",
+    "title": "2027年１月期の期末配当予想の修正（無配）及び株主優待制度の廃止に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "9031",
+    "date": "2026-12-10",
+    "kind": "拡充",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261209593852.pdf",
+    "summary": "",
+    "title": "株主優待制度の変更（拡充および電子化）に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "5031",
+    "date": "2026-12-10",
+    "kind": "拡充",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261210594428.pdf",
+    "summary": "",
+    "title": "株主優待制度の拡充（長期保有特典の新設）に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "3246",
+    "date": "2026-12-10",
+    "kind": "その他",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261207592526.pdf",
+    "summary": "",
+    "title": "株主優待の電子化に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "189A",
+    "date": "2026-12-10",
+    "kind": "その他",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261209593619.pdf",
+    "summary": "",
+    "title": "2026年11月末日基準の株主優待相当額の確定に関するお知らせ"
+  },
+  {
+    "auto": true,
     "code": "2109",
     "date": "2026-12-08",
     "kind": "変更",
