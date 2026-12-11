@@ -1,6 +1,27 @@
 [
   {
     "auto": true,
+    "code": "391A",
+    "date": "2026-12-11",
+    "kind": "その他",
+    "name": "山忠",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261210594806.pdf",
+    "summary": "",
+    "title": "株主優待制度の内容決定に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "1433",
+    "date": "2026-12-11",
+    "kind": "拡充",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261211595151.pdf",
+    "summary": "",
+    "title": "株主優待制度の追加・拡充に関するお知らせ"
+  },
+  {
+    "auto": true,
     "code": "9632",
     "date": "2026-12-10",
     "kind": "廃止",
