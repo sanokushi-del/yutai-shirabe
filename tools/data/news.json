@@ -1,6 +1,38 @@
 [
   {
     "auto": true,
+    "code": "5216",
+    "date": "2026-12-11",
+    "kind": "廃止",
+    "name": "倉元",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261211594964.pdf",
+    "summary": "",
+    "title": "株主優待制度の廃止に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "4979",
+    "date": "2026-12-11",
+    "kind": "拡充",
+    "name": "OATアグリオ",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261209593758.pdf",
+    "summary": "",
+    "title": "株主優待制度の一部変更（拡充）に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "4755",
+    "date": "2026-12-11",
+    "kind": "その他",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261211595147.pdf",
+    "summary": "",
+    "title": "第30期 株主優待制度に関するお知らせ"
+  },
+  {
+    "auto": true,
     "code": "391A",
     "date": "2026-12-11",
     "kind": "その他",
