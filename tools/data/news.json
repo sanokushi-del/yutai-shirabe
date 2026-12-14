@@ -1,6 +1,17 @@
 [
   {
     "auto": true,
+    "code": "4705",
+    "date": "2026-12-14",
+    "kind": "新設",
+    "name": "クリップ",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261212595636.pdf",
+    "summary": "",
+    "title": "株主優待制度の導入に関するお知らせ"
+  },
+  {
+    "auto": true,
     "code": "5216",
     "date": "2026-12-11",
     "kind": "廃止",
