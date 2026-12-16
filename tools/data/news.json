@@ -1,6 +1,26 @@
 [
   {
     "auto": true,
+    "code": "5616",
+    "date": "2026-12-16",
+    "kind": "変更",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261216597496.pdf",
+    "summary": "",
+    "title": "株主優待制度の一部変更に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "373A",
+    "date": "2026-12-16",
+    "kind": "再開",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261216597431.pdf",
+    "summary": "",
+    "title": "株主優待クーポンの利用再開および今後の対応に関するお知らせ"
+  },
+  {
+    "auto": true,
     "code": "7073",
     "date": "2026-12-15",
     "kind": "拡充",
