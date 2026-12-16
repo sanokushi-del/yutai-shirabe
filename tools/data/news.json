@@ -1,6 +1,27 @@
 [
   {
     "auto": true,
+    "code": "9413",
+    "date": "2026-12-16",
+    "kind": "変更",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261216597706.pdf",
+    "summary": "",
+    "title": "株主優待制度の一部変更に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "9272",
+    "date": "2026-12-16",
+    "kind": "新設",
+    "name": "ブティックス",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261216597603.pdf",
+    "summary": "",
+    "title": "株主優待制度の新設に関するお知らせ"
+  },
+  {
+    "auto": true,
     "code": "5616",
     "date": "2026-12-16",
     "kind": "変更",
@@ -18,6 +39,28 @@
     "source_url": "https://www.release.tdnet.info/inbs/140120261216597431.pdf",
     "summary": "",
     "title": "株主優待クーポンの利用再開および今後の対応に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "143A",
+    "date": "2026-12-16",
+    "kind": "新設",
+    "name": "イシン",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261215596621.pdf",
+    "summary": "",
+    "title": "株主還元方針（DOE）の策定、配当予想の修正（初配当・記念配当）及び株主優待制度の導入に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "143A",
+    "date": "2026-12-16",
+    "kind": "新設",
+    "name": "イシン",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261215596635.pdf",
+    "summary": "",
+    "title": "株主還元方針（DOE）の策定、配当予想の修正（初配当・記念配当）及び株主優待制度の導入に関する補足説明資料"
   },
   {
     "auto": true,
