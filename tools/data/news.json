@@ -1,6 +1,80 @@
 [
   {
     "auto": true,
+    "code": "7337",
+    "date": "2026-12-18",
+    "kind": "休止",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261218599136.pdf",
+    "summary": "",
+    "title": "株主優待制度における「ひろしま美術館招待券」進呈の一時休止について"
+  },
+  {
+    "auto": true,
+    "code": "6573",
+    "date": "2026-12-18",
+    "kind": "その他",
+    "name": "CRAVIA",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261217598863.pdf",
+    "summary": "",
+    "title": "（開示事項の経過）2026年12月31日基準日の株主優待制度の見送りに関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "4299",
+    "date": "2026-12-18",
+    "kind": "変更",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261216597710.pdf",
+    "summary": "",
+    "title": "株主優待制度の一部変更（優待品目の変更）に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "3231",
+    "date": "2026-12-18",
+    "kind": "新設",
+    "name": "野村不HD",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261218599344.pdf",
+    "summary": "",
+    "title": "株主優待制度の新設に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "2454",
+    "date": "2026-12-18",
+    "kind": "変更",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261217598828.pdf",
+    "summary": "",
+    "title": "株主優待制度の変更に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "220A",
+    "date": "2026-12-18",
+    "kind": "その他",
+    "name": "ファベル",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261217598285.pdf",
+    "summary": "",
+    "title": "株主優待（デジタルギフト）の受取先決定に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "1435",
+    "date": "2026-12-18",
+    "kind": "新設",
+    "name": "robot home",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261217598625.pdf",
+    "summary": "",
+    "title": "株主優待制度の新設に関するお知らせ"
+  },
+  {
+    "auto": true,
     "code": "9706",
     "date": "2026-12-17",
     "kind": "拡充",
