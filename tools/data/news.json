@@ -1,6 +1,58 @@
 [
   {
     "auto": true,
+    "code": "9044",
+    "date": "2026-12-23",
+    "kind": "変更",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261223501246.pdf",
+    "summary": "",
+    "title": "株主優待制度の変更に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "9001",
+    "date": "2026-12-23",
+    "kind": "拡充",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261222500994.pdf",
+    "summary": "",
+    "title": "「株主優待制度」の拡充に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "7477",
+    "date": "2026-12-23",
+    "kind": "新設",
+    "name": "ムラキ",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261223501522.pdf",
+    "summary": "",
+    "title": "設立70周年記念株主優待制度導入に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "5590",
+    "date": "2026-12-23",
+    "kind": "その他",
+    "name": "ネットスターズ",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261223501559.pdf",
+    "summary": "",
+    "title": "株主優待品の内容決定に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "254A",
+    "date": "2026-12-23",
+    "kind": "拡充",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261222501156.pdf",
+    "summary": "",
+    "title": "株主優待制度の拡充（継続保有条件の撤廃）に関するお知らせ ～ 冷凍うなぎをご自宅へ、100株以上で年間１万円相当の優待券 ～"
+  },
+  {
+    "auto": true,
     "code": "3174",
     "date": "2026-12-22",
     "kind": "その他",
