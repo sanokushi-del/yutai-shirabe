@@ -27,13 +27,15 @@ UA = "Mozilla/5.0 (compatible; yutai-shirabe-news/1.0; +https://yutai-shirabe.co
 
 # 表題から種類を決める（上から順に当てはめる）
 KIND_RULES = [
+    # 「廃止の見送り」「新設の中止」などは、制度そのものの廃止・休止ではないので種類を決めない
+    ("その他", r"(?:廃止|新設|導入|拡充|変更)の(?:見送り|取りやめ|取り止め|中止|撤回)"),
     ("廃止", r"廃止"),
     ("再開", r"再開|再導入"),
     ("拡充", r"変更（拡充）"),
     ("変更", r"一部変更|内容変更"),
     ("拡充", r"拡充|拡大|増額|充実"),
     ("新設", r"新設|導入|開始"),
-    ("休止", r"休止|中止|停止"),
+    ("休止", r"休止|中止|停止|見送り|取りやめ|取り止め"),
     ("変更", r"変更|改定|見直し|修正"),
 ]
 # 表題を「及び」「、」などで分け、「優待」を含む部分だけで種類を決める（「定款一部変更」「配当予想の修正」などに引っぱられない）
@@ -42,15 +44,21 @@ CLAUSE_SPLIT = re.compile(r"及び|および|並びに|ならびに|、|，")
 SKIP = re.compile(r"訂正|取消|延期のお知らせ|株主優待引当金|発送日|発送時期")
 
 
+# 優待の全部ではなく、一部の品や使い方だけが止まる発表（改善案22 T-2）。「休止」にすると、会社の優待の全部が
+# 止まった扱い（会社ページの断り・ランキングから外す）になるので「変更」にする
+PARTIAL_STOP = re.compile(r"一部|クーポンの利用|利用の?一時停止|[「『][^」』]+[」』](?:の)?(?:進呈|贈呈|提供|配布|利用)")
+
+
 def kind_of(title):
-    # 「（開示事項の経過）」は、前に出した発表の続き（日付や提携先の連絡など）なので種類を決めない
-    if re.match(r"[（(]開示事項の経過[）)]", title):
-        return "その他"
     target = "".join(c for c in CLAUSE_SPLIT.split(title) if "優待" in c) or title
-    for kind, rx in KIND_RULES:
-        if re.search(rx, target):
-            return kind
-    return "その他"
+    kind = next((k for k, rx in KIND_RULES if re.search(rx, target)), "その他")
+    # 「（開示事項の経過）」は、前に出した発表の続き（日付や提携先の連絡など）なので種類を決めない。
+    # ただし、廃止・休止（見送り）は会社ページの条件に関わるので、続きの発表でも種類を決める
+    if re.match(r"[（(]開示事項の経過[）)]", title) and kind not in ("廃止", "休止"):
+        return "その他"
+    if kind == "休止" and PARTIAL_STOP.search(target):
+        return "変更"
+    return kind
 
 
 def fetch(url):
