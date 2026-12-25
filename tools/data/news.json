@@ -1,6 +1,80 @@
 [
   {
     "auto": true,
+    "code": "7818",
+    "date": "2026-12-25",
+    "kind": "その他",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261221500061.pdf",
+    "summary": "",
+    "title": "株主優待の実施に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "7044",
+    "date": "2026-12-25",
+    "kind": "その他",
+    "name": "ピアラ",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261225504123.pdf",
+    "summary": "",
+    "title": "株主優待制度の継続に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "6630",
+    "date": "2026-12-25",
+    "kind": "変更",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261224503155.pdf",
+    "summary": "",
+    "title": "通期連結業績予想の修正（上方修正）及び 株主優待制度の変更の趣旨に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "5868",
+    "date": "2026-12-25",
+    "kind": "その他",
+    "name": "ロココ",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261225503684.pdf",
+    "summary": "",
+    "title": "株主優待制度の詳細決定に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "456A",
+    "date": "2026-12-25",
+    "kind": "その他",
+    "name": "ヒューマンメイド",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261224503149.pdf",
+    "summary": "",
+    "title": "2027年1月期株主優待制度の内容に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "3667",
+    "date": "2026-12-25",
+    "kind": "その他",
+    "name": "enish",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261225504001.pdf",
+    "summary": "",
+    "title": "アクティブ・トレジャリー事業の終了、第24回新株予約権に係る資金使途の変更及び株主優待に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "3135",
+    "date": "2026-12-25",
+    "kind": "変更",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261225503240.pdf",
+    "summary": "",
+    "title": "株主優待品の内容変更（利用範囲の拡大）に関するお知らせ"
+  },
+  {
+    "auto": true,
     "code": "9044",
     "date": "2026-12-23",
     "kind": "変更",
