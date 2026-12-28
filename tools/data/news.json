@@ -1,6 +1,27 @@
 [
   {
     "auto": true,
+    "code": "3657",
+    "date": "2026-12-28",
+    "kind": "拡充",
+    "name": "ポールHD",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261225503785.pdf",
+    "summary": "",
+    "title": "特別優待の拡充に関するお知らせ"
+  },
+  {
+    "auto": true,
+    "code": "3646",
+    "date": "2026-12-28",
+    "kind": "拡充",
+    "source_label": "TDnet",
+    "source_url": "https://www.release.tdnet.info/inbs/140120261225503862.pdf",
+    "summary": "",
+    "title": "株主優待制度の拡充に関するお知らせ"
+  },
+  {
+    "auto": true,
     "code": "7818",
     "date": "2026-12-25",
     "kind": "その他",
